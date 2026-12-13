@@ -1,0 +1,88 @@
+
+===== система =====
+OS: Bazzite (bazzite 45)
+KERNEL: 6.18.64-ogc1.1.fc45.x86_64
+ARCH: x86_64
+UPTIME: up 3 minutes
+
+--- вердикт по ядру (нужно >= 6.12 для xe/BMG) ---
+OK: ядро 6.18.64 поддерживает xe для Battlemage
+
+===== GPU: PCI =====
+c7:00.0 VGA compatible controller [0300]: Intel Corporation Battlemage G21 [Arc B580] [8086:e20b]
+ca:00.0 Display controller [0380]: Advanced Micro Devices, Inc. [AMD/ATI] Strix [Radeon 880M / 890M] [1002:150e] (rev d1)
+
+===== GPU: линк (LnkCap / LnkSta) и ReBAR =====
+--- c7:00.0 ---
+	Kernel driver in use: xe
+
+--- Resizable BAR (в BIOS: ReBAR + Above 4G, CSM off) ---
+
+===== GPU: драйвер xe / i915 =====
+xe                   4427776  12
+intel_vsec             28672  2 pmt_telemetry,xe
+i915                 5332992  0
+
+total 0
+drwxr-xr-x. 2 root root        120 Dec 13 12:31 by-path
+crw-rw----+ 1 root video  226,   0 Dec 13 12:31 card0
+crw-rw----+ 1 root video  226,   1 Dec 13 12:31 card1
+crw-rw-rw-. 1 root render 226, 128 Dec 13 12:31 renderD128
+crw-rw-rw-. 1 root render 226, 129 Dec 13 12:31 renderD129
+
+===== GPU: Level Zero / SYCL / OpenCL =====
+  нет sycl-ls (пакет intel-oneapi-... или xestrata)
+Platform #0: Intel(R) OpenCL Graphics (discrete)
+ `-- Device #0: Intel(R) Arc(TM) B580 Graphics
+  нет xpu-smi
+
+===== группы и права =====
+uid=1000(oleg) gid=1000(oleg) groups=1000(oleg),10(wheel) context=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023
+render: render:x:105:
+crw-rw-rw-. 1 root render 226, 128 Dec 13 12:31 /dev/dri/renderD128
+crw-rw-rw-. 1 root render 226, 129 Dec 13 12:31 /dev/dri/renderD129
+
+===== версии стека =====
+mesa-utils               -
+libze-intel-gpu1         -
+intel-opencl-icd         -
+intel-level-zero-gpu     -
+intel-ocloc              -
+IGC (нужен > 2.30 или обход): -
+Mesa: 
+
+===== память и диск =====
+               total        used        free      shared  buff/cache   available
+Mem:            58Gi       4.9Gi        45Gi       160Mi       8.6Gi        53Gi
+Swap:           15Gi          0B        15Gi
+
+Filesystem      Size  Used Avail Use% Mounted on
+composefs        44M   44M     0 100% /
+/dev/nvme1n1p6  251G  184G   66G  74% /etc
+devtmpfs        4.0M     0  4.0M   0% /dev
+efivarfs        128K   51K   73K  41% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme1n1p6  251G  184G   66G  74% /var
+/dev/nvme1n1p6  251G  184G   66G  74% /var/home
+/dev/nvme1n1p5  2.0G  635M  1.2G  35% /boot
+/dev/nvme1n1p1   96M   78M   19M  81% /boot/efi
+/dev/nvme0n1p4  5.0G  3.6G  1.3G  75% /run/media/system/rootfs
+
+--- swappiness / zram ---
+60
+NAME       ALGORITHM DISKSIZE DATA COMPR TOTAL STREAMS MOUNTPOINT
+/dev/zram0 zstd           16G   4K   64B   20K         [SWAP]
+
+===== CPU =====
+model name	: AMD Ryzen AI 9 HX PRO 370 w/ Radeon 890M
+avx512f
+avx512dq
+avx512ifma
+avx512cd
+avx512bw
+24
+
+===== итог =====
+Скопируйте весь вывод этого файла в чат Hermes и приложите значения:
+  1) uname -r       2) LnkSta (x? Gen?)   3) sycl-ls   4) df -h на разделе моделей   5) ReBAR
