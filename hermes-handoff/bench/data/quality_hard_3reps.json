@@ -1,0 +1,116 @@
+{
+ "gpt-oss:20b": {
+  "reps": 4,
+  "scores": [
+   6,
+   7,
+   7,
+   7
+  ],
+  "per_check": {
+   "math_multi": 3,
+   "logic_formal": 4,
+   "code_hard": 4,
+   "constraint": 0,
+   "unit": 4,
+   "needle_decoy": 4,
+   "state": 4,
+   "json": 4
+  }
+ },
+ "qwen3-4b": {
+  "reps": 4,
+  "scores": [
+   5,
+   6,
+   6,
+   6
+  ],
+  "per_check": {
+   "math_multi": 3,
+   "logic_formal": 4,
+   "code_hard": 0,
+   "constraint": 0,
+   "unit": 4,
+   "needle_decoy": 4,
+   "state": 4,
+   "json": 4
+  }
+ },
+ "ornith-1.5:35b": {
+  "reps": 4,
+  "scores": [
+   5,
+   5,
+   5,
+   5
+  ],
+  "per_check": {
+   "math_multi": 4,
+   "logic_formal": 4,
+   "code_hard": 0,
+   "constraint": 0,
+   "unit": 0,
+   "needle_decoy": 4,
+   "state": 4,
+   "json": 4
+  }
+ },
+ "ornith-1.5:9b": {
+  "reps": 4,
+  "scores": [
+   4,
+   5,
+   5,
+   5
+  ],
+  "per_check": {
+   "math_multi": 3,
+   "logic_formal": 4,
+   "code_hard": 0,
+   "constraint": 0,
+   "unit": 0,
+   "needle_decoy": 4,
+   "state": 4,
+   "json": 4
+  }
+ },
+ "gemma4:12b-it-qat": {
+  "reps": 4,
+  "scores": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "per_check": {
+   "math_multi": 0,
+   "logic_formal": 4,
+   "code_hard": 0,
+   "constraint": 0,
+   "unit": 0,
+   "needle_decoy": 4,
+   "state": 4,
+   "json": 4
+  }
+ },
+ "qwen36": {
+  "reps": 4,
+  "scores": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "per_check": {
+   "math_multi": 0,
+   "logic_formal": 4,
+   "code_hard": 0,
+   "constraint": 0,
+   "unit": 0,
+   "needle_decoy": 4,
+   "state": 4,
+   "json": 4
+  }
+ }
+}

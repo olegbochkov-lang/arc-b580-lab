@@ -1,0 +1,67 @@
+{
+ "origin": "win-desktop",
+ "host": "DESKTOP-BJN1KVI",
+ "os": "win32",
+ "harvest_kernel": "3.6.6-1cdd4371.x86_64",
+ "harvested_on": "DESKTOP-BJN1KVI win32",
+ "cpu": "AMD Ryzen AI 9 HX PRO 370 w/ Radeon 890M",
+ "ram_gb": null,
+ "gpus": [
+  {
+   "name": "Intel(R) Arc(TM) B580 Graphics",
+   "note": "driver 32.0.101.9175"
+  },
+  {
+   "name": "AMD Radeon(TM) 890M Graphics",
+   "note": "driver 32.0.32029.2010"
+  }
+ ],
+ "ollama": {
+  "version": "0.40.22",
+  "models": [
+   {
+    "name": "mid:latest",
+    "size_gb": 7.2,
+    "params": "11.9B",
+    "quant": "Q4_0"
+   },
+   {
+    "name": "gemma4:12b-it-qat",
+    "size_gb": 7.2,
+    "params": "11.9B",
+    "quant": "Q4_0"
+   },
+   {
+    "name": "qwen38-9b-unc:latest",
+    "size_gb": 5.8,
+    "params": "9.2B",
+    "quant": "Q4_K_M"
+   },
+   {
+    "name": "qwen38-27b-abl:latest",
+    "size_gb": 13.3,
+    "params": "27.3B",
+    "quant": "Q3_K_L"
+   },
+   {
+    "name": "ornith-1.5:9b",
+    "size_gb": 6.6,
+    "params": "9.0B",
+    "quant": "Q4_K_M"
+   },
+   {
+    "name": "ornith-1.5:35b",
+    "size_gb": 22.6,
+    "params": "35.5B",
+    "quant": "Q4_K_M"
+   },
+   {
+    "name": "nomic-embed-text:latest",
+    "size_gb": 0.3,
+    "params": "137M",
+    "quant": "F16"
+   }
+  ]
+ },
+ "collected_at": "2026-12-13T19:08:56+00:00"
+}

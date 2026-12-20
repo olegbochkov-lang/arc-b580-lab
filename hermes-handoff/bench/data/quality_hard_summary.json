@@ -1,0 +1,86 @@
+[
+ {
+  "model": "gpt-oss:20b",
+  "score": 7,
+  "checks": {
+   "math_multi": true,
+   "logic_formal": true,
+   "code_hard": true,
+   "constraint": false,
+   "unit": true,
+   "needle_decoy": true,
+   "state": true,
+   "json": true
+  }
+ },
+ {
+  "model": "qwen3-4b",
+  "score": 6,
+  "checks": {
+   "math_multi": true,
+   "logic_formal": true,
+   "code_hard": false,
+   "constraint": false,
+   "unit": true,
+   "needle_decoy": true,
+   "state": true,
+   "json": true
+  }
+ },
+ {
+  "model": "ornith-1.5:9b",
+  "score": 5,
+  "checks": {
+   "math_multi": true,
+   "logic_formal": true,
+   "code_hard": false,
+   "constraint": false,
+   "unit": false,
+   "needle_decoy": true,
+   "state": true,
+   "json": true
+  }
+ },
+ {
+  "model": "ornith-1.5:35b",
+  "score": 5,
+  "checks": {
+   "math_multi": true,
+   "logic_formal": true,
+   "code_hard": false,
+   "constraint": false,
+   "unit": false,
+   "needle_decoy": true,
+   "state": true,
+   "json": true
+  }
+ },
+ {
+  "model": "qwen36",
+  "score": 4,
+  "checks": {
+   "math_multi": false,
+   "logic_formal": true,
+   "code_hard": false,
+   "constraint": false,
+   "unit": false,
+   "needle_decoy": true,
+   "state": true,
+   "json": true
+  }
+ },
+ {
+  "model": "gemma4:12b-it-qat",
+  "score": 4,
+  "checks": {
+   "math_multi": false,
+   "logic_formal": true,
+   "code_hard": false,
+   "constraint": false,
+   "unit": false,
+   "needle_decoy": true,
+   "state": true,
+   "json": true
+  }
+ }
+]

@@ -1,0 +1,37 @@
+{
+ "origin": "bazzite-linux",
+ "host": "steamdeck",
+ "os": "linux (Bazzite)",
+ "kernel": "6.18.64-ogc1.1.fc45.x86_64",
+ "cpu": "AMD Ryzen AI 9 HX PRO 370 w/ Radeon 890M",
+ "ram_gb": 58.5,
+ "gpus": [
+  {
+   "name": "Intel Corporation Battlemage G21 [Arc B580] [8086:e20b]",
+   "note": ""
+  },
+  {
+   "name": "Advanced Micro Devices, Inc. [AMD/ATI] Strix [Radeon 880M / 890M] [1002:150e] (rev d1)",
+   "note": ""
+  }
+ ],
+ "ollama": {
+  "version": "0.40.21",
+  "models": [
+   {
+    "name": "qwen36:latest",
+    "size_gb": 22.6,
+    "params": "35.5B",
+    "quant": "Q4_K_M"
+   },
+   {
+    "name": "qwen3.6:35b-a3b",
+    "size_gb": 22.6,
+    "params": "35.5B",
+    "quant": "Q4_K_M"
+   }
+  ]
+ },
+ "collected_at": "2026-12-13T12:45:30+00:00",
+ "notes": "Замер 13.12.2026 на живой Ollama (systemd --user ollama-igpu.service: OLLAMA_IGPU_ENABLE=1, OLLAMA_VULKAN=1, ctx 65536). size_vram=22.2 ГБ = GTT, а не выделенная VRAM. Intel Arc B580 в этой загрузке есть (xe), но LLM на ней мерились отдельно через llama.cpp SYCL (см. arc-b580-lab)."
+}

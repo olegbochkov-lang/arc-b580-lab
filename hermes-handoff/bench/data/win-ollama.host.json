@@ -1,0 +1,22 @@
+{
+ "origin": "win-ollama",
+ "host": "desktop-win",
+ "os": "windows (dual-boot, разобрано с Linux)",
+ "kernel": "6.18.64-ogc1.1.fc45.x86_64",
+ "harvested_on": "steamdeck linux (Bazzite)",
+ "cpu": "AMD Ryzen AI 9 HX PRO 370 w/ Radeon 890M",
+ "ram_gb": 58.5,
+ "gpus": [
+  {
+   "name": "Intel Corporation Battlemage G21 [Arc B580] [8086:e20b]",
+   "note": ""
+  },
+  {
+   "name": "Advanced Micro Devices, Inc. [AMD/ATI] Strix [Radeon 880M / 890M] [1002:150e] (rev d1)",
+   "note": ""
+  }
+ ],
+ "ollama": {},
+ "collected_at": "2026-12-13T12:46:25+00:00",
+ "notes": "Windows-сторона той же машины (dual-boot). Замеры из %LOCALAPPDATA%\\Ollama\\server*.log от 10-13.12.2026. GTX 1080 (eGPU OCuLink) в этих загрузках не участвовала; в Linux-загрузке 13.12 её нет на шине вообще."
+}
