@@ -1,0 +1,8 @@
+# summary — origin `steamdeck-bazzite` (Bazzite 45, Ryzen AI 9 HX PRO 370, 58.5 ГБ DDR5)
+
+- Записей: 22 — 6 инвентарных `api:tags` (Ollama 0.40.21: gpt-oss:20b, ornith-1.5:9b/35b, gemma4:12b-it-qat, qwen36:latest, qwen3.6:35b-a3b) + 16 живых замеров (Ollama igpu: 5 моделей × decode 400 ток. на code-промпте и × 400 ток. на списочном, плюс prefill по ~2k промпту `collect.py --run`; llama.cpp Vulkan: qwen4-35b-a3b UD-Q2_K_XL `llama-bench` pp512/tg128×3).
+- Устройства: только **Radeon 890M** (iGPU, Vulkan/GTT, `size_vram` = GTT, ctx 65536). **Intel Arc B580 в этой загрузке отсутствует на PCI-шине** (lspci и /dev/dri — только AMD; в журналах `xe 0000:c7:00.0` был до 13.12.2026, в boot 20.12 не перечислился) → все Arc-колонки, ArcAngel и llama.cpp SYCL структурно не измерены (eGPU/OCuLink не поднялся, не драйвер).
+- 890M, decode 400 ток. (code-промпт) / prefill ~2k промпта, ctx 65536: qwen36 33.7 / 560 · ornith-1.5:35b 26.5 / 587 · gpt-oss:20b 19.0 / 618 · ornith-1.5:9b 13.5 / 413 · gemma4:12b-it-qat 9.9 / 347 tok/s. Ollama-цифры с MTP-драфтером (короткие ответы завышены; честный decode — из 400-токенных строк).
+- Новое для матрицы: **qwen4-35b-a3b (UD-Q2_K_XL, 27.7 ГБ) на 890M через llama.cpp Vulkan: tg 21.5, pp 441 tok/s** — клетка qwen4 на iGPU закрыта (Arc-замер 103.7 tok/s из arc-b580-lab остаётся), файл уже лежал в `~/models/arcangel`, ничего не скачивалось.
+- Нет на хосте: Strata/XeStrata, Magnitude CLI, LM Studio, baseRT — не установлены, замеры не выполнялись; podman-образы `llama.cpp:full-intel`, `full-vulkan`, `arcangel` на месте, но SYCL/ArcAngel без Arc B580 не стартуют.
+- Существующие файлы `bench/data/` не изменялись; новые файлы — только `steamdeck-bazzite.jsonl` + `.host.json`.

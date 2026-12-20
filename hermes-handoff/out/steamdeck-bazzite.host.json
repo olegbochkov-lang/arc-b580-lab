@@ -1,0 +1,18 @@
+{
+ "origin": "steamdeck-bazzite",
+ "host": "steamdeck",
+ "os": "linux (Bazzite)",
+ "harvest_kernel": "6.18.64-ogc1.1.fc45.x86_64",
+ "harvested_on": "steamdeck linux (Bazzite)",
+ "cpu": "AMD Ryzen AI 9 HX PRO 370 w/ Radeon 890M",
+ "ram_gb": 58.5,
+ "gpus": [
+  {
+   "name": "Advanced Micro Devices, Inc. [AMD/ATI] Strix [Radeon 880M / 890M] [1002:150e] (rev d1)",
+   "note": ""
+  }
+ ],
+ "ollama": {},
+ "collected_at": "2026-12-20T14:36:33+00:00",
+ "notes": "Rescan 2026-12-20: Intel Arc B580 (8086:e20b) НЕТ на шине PCI — lspci/lspci -nn показывают только AMD 890M (1002:150e, c6:00.0) и /dev/dri содержит только card1/renderD128 (AMD). В журналах карта была в загрузках до 2026-12-13 21:00 (boot -1: xe 0000:c7:00.0 B580, VRAM 12 GiB; после Xe-hang 13.12 16:25 'TLB invalidation fence timeout' и ребута в 20:34 карта ещё поднималась). В текущей загрузке 20.12.2026 8086:e20b (ранее c7:00.0 за мостом c5:00.0) отсутствует — eGPU/OCuLink не перечислился (питание/кабель/цикл питания), не драйвер. Поэтому все Arc-колонки в этом прогоне — структурный пробел, замеры только 890M. Ollama 0.40.21 (systemd --user ollama-igpu.service, OLLAMA_IGPU_ENABLE=1, OLLAMA_VULKAN=1, ctx 65536) видит один Vulkan0 = Radeon 890M; size_vram=size_gb — это GTT, а не выделенная VRAM. На хосте также есть podman-образы ghcr.io/ggml-org/llama.cpp:full-intel, full-vulkan, localhost/arcangel (ArcAngel 1.2.1), но ArcAngel/SYCL без Arc B580 не запускаются. Strata/XeStrata, Magnitude CLI, LM Studio, baseRT на этой загрузке не установлены."
+}
